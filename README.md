@@ -230,10 +230,4 @@ npm run dev      # Inicia o servidor de desenvolvimento
 
 Este projeto foi desenvolvido para fins educacionais como parte do curso de Tecnologia em Desenvolvimento de Sistemas para Internet da FIAP.
 
-#
-
-**Desenvolvido com ❤️ para a saúde**
-
-[🏥 Hospital das Clínicas] | [📧 Contato] | [📱 (11) 2661-0000]
-
 </div>
