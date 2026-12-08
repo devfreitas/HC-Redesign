@@ -1,12 +1,10 @@
 # Hospital das Clínicas - 404-Not-Founders
-
 Um sistema moderno e intuitivo para agendamento de consultas e exames médicos, desenvolvido com React, TypeScript e Tailwind CSS.
 
-## 📋 Sobre o Projeto
-
+## Sobre o Projeto
 O Hospital das Clínicas é uma plataforma web desenvolvida para facilitar o agendamento de consultas médicas e exames laboratoriais. O sistema oferece uma interface moderna, intuitiva e totalmente responsiva, proporcionando uma experiência excepcional aos usuários.
 
-## 👥 Equipe
+## Equipe
 
 ### Desenvolvedores
 - **João Victor Veronesi** - Desenvolvedor Front End 
@@ -21,16 +19,7 @@ O Hospital das Clínicas é uma plataforma web desenvolvida para facilitar o age
   - GitHub: [@devfreitas](https://github.com/devfreitas)
   - LinkedIn: [Rafael Freitas](https://www.linkedin.com/in/rafael-freitas-9345492b5/)
 
-### Instituição
-**FIAP - Faculdade de Informática e Administração Paulista**  
-Curso: Tecnologia em Desenvolvimento de Sistemas para Internet  
-Equipe: 404-Not-Founders - Turma: 1TDSPI 
-
-## 📼 Vídeo de apresentação
-https://youtu.be/SkvDIZv1Q3o
-
-
-### 🎯 Objetivos
+### Objetivos
 
 - Facilitar o agendamento de consultas e exames
 - Oferecer uma interface moderna e acessível
@@ -38,33 +27,32 @@ https://youtu.be/SkvDIZv1Q3o
 - Implementar autenticação e rotas protegidas
 - Utilizar componentes reutilizáveis com props
 
-## ✨ Funcionalidades
-
-### 🔐 Autenticação
+## Funcionalidades
+### Autenticação
 - Sistema de login com "validação"
 - Cadastro de novos usuários
 - Rotas protegidas
 - Persistência de sessão
 
-### 🩺 Agendamentos
+### Agendamentos
 - Consultas médicas por especialidade
 - Exames laboratoriais
 - Busca e filtros avançados
 - Modal com detalhes das especialidades
 
-### 🎨 Interface
+### Interface
 - Design moderno com Tailwind CSS
 - Animações suaves e micro-interações
 - Efeitos glassmorphism
 - Tema azul e branco
 - Totalmente responsivo
 
-### ⚡ Funcionalidades Avançadas
+### Funcionalidades Avançadas
 - Componentes reutilizáveis
 - Hooks customizados
 - Validação de formulários
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Frontend
 - **React 19+** - Biblioteca JavaScript para interfaces
@@ -77,7 +65,7 @@ https://youtu.be/SkvDIZv1Q3o
 - **Vite** - Build tool e dev server
 - **ESLint** - Linter para JavaScript/TypeScript
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 src/
@@ -110,46 +98,9 @@ src/
 └── index.css           # Estilos globais
 ```
 
-## 🚀 Como Executar
+## Conceitos Implementados
 
-### Pré-requisitos
-- Node.js 18+ 
-- npm ou yarn
-
-### Instalação
-
-1. **Clone o repositório**
-```bash
-git clone https://github.com/seu-usuario/hospital-clinicas.git
-cd hospital-clinicas
-```
-
-2. **Instale as dependências**
-```bash
-npm install tailwindcss @tailwindcss/vite
-npm install react-router-dom
-npm install react-icons
-```
-
-3. **Execute o projeto**
-```bash
-npm run dev
-```
-
-4. **Acesse no navegador**
-```
-http://localhost:5173
-```
-
-### Scripts Disponíveis
-
-```bash
-npm run dev      # Inicia o servidor de desenvolvimento
-```
-
-## 🎨 Conceitos Implementados
-
-### 🪝 Hooks
+### Hooks
 - **useState** - Gerenciamento de estado local
 - **useEffect** - Efeitos colaterais e ciclo de vida
 - **useContext** - Consumo de contextos
@@ -158,14 +109,14 @@ npm run dev      # Inicia o servidor de desenvolvimento
 - **useLocation** - Acesso à localização atual
 - **Hooks Customizados** - useForm, useLocalStorage, useAuth
 
-### 🔧 Props
+### Props
 - **Tipagem com TypeScript** - Interfaces para props
 - **Props opcionais** - Valores padrão
 - **Props condicionais** - Renderização condicional
 - **Event handlers** - Funções como props
 - **Children props** - Composição de componentes
 
-### 🛣️ Rotas
+### Rotas
 - **BrowserRouter** - Roteamento principal
 - **Routes & Route** - Definição de rotas
 - **NavLink** - Links com estado ativo
@@ -173,40 +124,40 @@ npm run dev      # Inicia o servidor de desenvolvimento
 - **Navegação programática** - useNavigate
 - **Estado de navegação** - Passagem de dados entre rotas
 
-## 📱 Funcionalidades por Página
+## Funcionalidades por Página
 
-### 🏠 Home
+### Home
 - Hero section com animações
 - Apresentação dos serviços
 - Estatísticas do hospital
 - Localização com mapa integrado
 
-### 🔐 Login/Cadastro
+### Login/Cadastro
 - Formulários com validação
 - Autenticação simulada
 - Persistência de credenciais
 - Redirecionamento inteligente
 
-### 🩺 Consultas
+### Consultas
 - Lista de especialidades médicas
 - Busca e filtros
 - Sistema de favoritos
 - Modal com detalhes
 - Atalhos de teclado
 
-### 🔬 Exames
+### Exames
 - Catálogo de exames disponíveis
 - Informações de preparo
 - Categorização por tipo
 - Agendamento direto
 
-### 📞 Contato
+### Contato
 - Formulário de contato
 - Informações do hospital
 - Mapa de localização
 - Múltiplos canais de comunicação
 
-## 🎯 Destaques Técnicos
+## Destaques Técnicos
 
 ### Arquitetura
 - **Componentização** - Componentes reutilizáveis
@@ -226,8 +177,6 @@ npm run dev      # Inicia o servidor de desenvolvimento
 - **Acessibilidade** - Boas práticas 
 
 
-## 📄 Licença
+## Licença
 
-Este projeto foi desenvolvido para fins educacionais como parte do curso de Tecnologia em Desenvolvimento de Sistemas para Internet da FIAP.
-
-</div>
+Este projeto foi desenvolvido para fins educacionais como parte do curso Análise e Desenvolvimento de sistemas da FIAP.
